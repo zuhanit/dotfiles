@@ -9,6 +9,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     helix.url = "github:helix-editor/helix";
+    zushell = {
+      url = "git+file:///home/zuhanit/zushell";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

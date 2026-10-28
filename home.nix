@@ -33,7 +33,7 @@
     pkgs.nushell
     pkgs.carapace
     pkgs.starship
-    pkgs.dart-sass
+    inputs.zushell.packages.${pkgs.system}.default
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
