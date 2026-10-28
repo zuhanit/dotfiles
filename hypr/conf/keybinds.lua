@@ -55,6 +55,8 @@ hl.bind(vars.kbMusicPlayerWorkspace, hl.dsp.workspace.toggle_special("music"))
 hl.bind(vars.kbMoveMusicPlayerWorkspace, hl.dsp.window.move({ workspace = "special:music" }))
 hl.bind(vars.kbDiscordWorkspace, hl.dsp.workspace.toggle_special("discord"))
 hl.bind(vars.kbMoveDiscordWorkspace, hl.dsp.window.move({ workspace = "special:discord" }))
+hl.bind(vars.kbDocumentWorkspace, hl.dsp.workspace.toggle_special("document"))
+hl.bind(vars.kbMoveDocumentWorkspace, hl.dsp.window.move({ workspace = "special:document" }))
 
 -- Go to workspace -1/+1
 hl.bind(vars.kbPrevWs, hl.dsp.focus({ workspace = "e+1" }))

@@ -39,9 +39,11 @@ return {
   kbMoveMusicPlayerWorkspace = "SUPER + SHIFT + S",
   kbDiscordWorkspace         = "SUPER + C",
   kbMoveDiscordWorkspace     = "SUPER + SHIFT + C",
+  kbDocumentWorkspace        = "SUPER + D",
+  kbMoveDocumentWorkspace    = "SUPER + SHIFT + D",
 
   -- Workspaces
-  kbNextWs                   = "SUPER + mouse_down",
+  kbNextWs                   = "SUPER + mouse_down" ,
   kbPrevWs                   = "SUPER + mouse_up",
 
   -- Misc
