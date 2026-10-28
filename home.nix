@@ -33,6 +33,7 @@
     pkgs.nushell
     pkgs.carapace
     pkgs.starship
+    pkgs.dart-sass
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
@@ -77,6 +78,12 @@
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
 
+  programs.direnv = {
+    enable = true;
+    nix-direnv.enable = true;
+    enableNushellIntegration = true;
+  };
+
   programs.helix = {
     enable = true;
     package = inputs.helix.packages.${pkgs.stdenv.hostPlatform.system}.default;
@@ -86,6 +93,7 @@
       pkgs.lua-language-server
       pkgs.roslyn-ls
       pkgs.typescript-language-server
+      pkgs.vscode-langservers-extracted
     ];
     settings = {
       theme = "everforest_light";
