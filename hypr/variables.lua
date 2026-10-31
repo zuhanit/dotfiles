@@ -41,6 +41,8 @@ return {
   kbMoveDiscordWorkspace     = "SUPER + SHIFT + C",
   kbDocumentWorkspace        = "SUPER + D",
   kbMoveDocumentWorkspace    = "SUPER + SHIFT + D",
+  kbTempWorkspace            = "SUPER + T",
+  kbMoveTempWorkspace        = "SUPER + SHIFT + T",
 
   -- Workspaces
   kbNextWs                   = "SUPER + mouse_down" ,

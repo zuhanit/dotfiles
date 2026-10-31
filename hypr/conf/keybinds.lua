@@ -57,6 +57,8 @@ hl.bind(vars.kbDiscordWorkspace, hl.dsp.workspace.toggle_special("discord"))
 hl.bind(vars.kbMoveDiscordWorkspace, hl.dsp.window.move({ workspace = "special:discord" }))
 hl.bind(vars.kbDocumentWorkspace, hl.dsp.workspace.toggle_special("document"))
 hl.bind(vars.kbMoveDocumentWorkspace, hl.dsp.window.move({ workspace = "special:document" }))
+hl.bind(vars.kbTempWorkspace, hl.dsp.workspace.toggle_special("temp"))
+hl.bind(vars.kbMoveTempWorkspace, hl.dsp.window.move({ workspace = "special:temp" }))
 
 -- Go to workspace -1/+1
 hl.bind(vars.kbPrevWs, hl.dsp.focus({ workspace = "e+1" }))
