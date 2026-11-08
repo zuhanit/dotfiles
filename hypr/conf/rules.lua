@@ -23,6 +23,12 @@ hl.window_rule({
   workspace = "special:discord silent",
 })
 
+hl.window_rule({
+  name = "notion-workspace",
+  match = { class = "^notion$" },
+  workspace = "special:document silent"
+})
+
 -- Hyprland-run windowrule
 hl.window_rule({
     name  = "move-hyprland-run",
