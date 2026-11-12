@@ -73,6 +73,7 @@
 
   home.sessionPath = [
     "$HOME/.local/bin"
+    "$HOME/.local/share/JetBrains/Toolbox/scripts"
   ];
 
   # Let Home Manager install and manage itself.
