@@ -33,6 +33,10 @@
     pkgs.nushell
     pkgs.carapace
     pkgs.starship
+    pkgs.grim
+    pkgs.slurp
+    pkgs.hyprpicker
+    pkgs.wl-clipboard
     inputs.zushell.packages.${pkgs.system}.default
   ];
 

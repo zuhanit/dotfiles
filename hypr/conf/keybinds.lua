@@ -16,6 +16,8 @@ hl.bind(vars.kbMenu, hl.dsp.exec_cmd(vars.menu))
 hl.bind(vars.kbFileManager, hl.dsp.exec_cmd(vars.fileManager))
 hl.bind(vars.kbTerminal, hl.dsp.exec_cmd(vars.terminal))
 hl.bind(vars.kbRestartShell, hl.dsp.exec_cmd("zushell quit; zushell"))
+-- Screenshot: freeze the screen with hyprpicker, select a region, copy it to the clipboard
+hl.bind(vars.kbScreenshotRegion, hl.dsp.exec_cmd([[sh -c 'hyprpicker -r -z & p=$!; sleep 0.2; g=$(slurp); [ -n "$g" ] && grim -g "$g" - | wl-copy; kill $p']]))
 
 -- Window Actions
 for _, dir in ipairs({ "left", "right", "up", "down"}) do

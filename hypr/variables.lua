@@ -54,4 +54,5 @@ return {
   kbFileManager              = "SUPER + E",
   kbMenu                     = "SUPER + R",
   kbRestartShell             = "SUPER + SHIFT + B",
+  kbScreenshotRegion         = "CTRL + SUPER + 3",
 }
