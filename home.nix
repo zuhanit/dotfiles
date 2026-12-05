@@ -73,6 +73,7 @@
   #
   home.sessionVariables = {
     EDITOR = "hx";
+    SUDO_EDITOR = "hx";
   };
 
   home.sessionPath = [
