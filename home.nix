@@ -102,7 +102,7 @@
       pkgs.vscode-langservers-extracted
     ];
     settings = {
-      theme = "everforest_light";
+      theme = "wolf-alabaster-light-mono";
       editor = {
         auto-format = true;
         bufferline = "multiple";
@@ -186,7 +186,7 @@
     settings = {
       font-size = 12;
       font-family = "Ioskeley Mono";
-      theme = "Everforest Light Med";
+      theme = "Alabaster";
     };
   };
 
